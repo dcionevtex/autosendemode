@@ -1,0 +1,25 @@
+:global(.vtex-store__template),
+:global(.vtex-modal-layout-0-x-container),
+:global(.vtex-minicart-2-x-drawer),
+:global(.vtex-telemarketing-2-x-portalContainer),
+:global(.vtex-login-2-x-portalContainer) {
+  --black-dark: #111a23;
+  --fresh-blue: #78be20;
+  --fresh-blue-dark: #249e07;
+  --fresh-blue-lightest: #d9efe3;
+  --fresh-orange: #dd431c;
+  --fresh-darkest: #111a23;
+  --green-dark: #78be20;
+  --black-medium: #354452;
+  --b2b-header-blue-medium: #354452;
+  --b2b-header-white: #fff;
+  --blue-medium: #354452;
+  --b2b-blue-darkest: #111a23;
+  --lines-dark: #c4c4c4;
+  --lines-darker: #a6acb1;
+  --lines-light: #e6e6e6;
+  --serious-blue-dark: #249e07;
+  --serious-black: #111a23;
+  --serious-orange: #e9b117;
+  --base: #fff;
+}
